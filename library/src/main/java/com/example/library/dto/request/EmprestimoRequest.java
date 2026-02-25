@@ -1,4 +1,6 @@
 package com.example.library.dto.request;
 
-public class EmprestimoRequest {
-}
+public record EmprestimoRequest (
+        int livro_id,
+        int usuario_id
+) {}

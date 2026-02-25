@@ -1,4 +1,7 @@
 package com.example.library.dto.response;
 
-public class UsuarioResponse {
-}
+public record UsuarioResponse (
+        int id,
+        String nome,
+        String email
+){}

@@ -1,4 +1,6 @@
 package com.example.library.dto.request;
 
-public class UsuarioRequest {
-}
+public record UsuarioRequest (
+        String nome,
+        String email
+){}

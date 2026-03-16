@@ -1,12 +1,25 @@
 package com.example.library.model;
 
+import io.swagger.v3.oas.annotations.media.Schema;
+
 import java.time.LocalDate;
 
+@Schema(description = "Entidade que representa um empréstimo de livro")
 public class Emprestimo {
+
+    @Schema(description = "ID único do empréstimo", example = "1")
     private int id;
+
+    @Schema(description = "ID do livro emprestado", example = "3")
     private int livro_id;
+
+    @Schema(description = "ID do usuário que realizou o empréstimo", example = "2")
     private int usuario_id;
+
+    @Schema(description = "Data em que o empréstimo foi realizado", example = "2025-03-16")
     private LocalDate data_emprestimo;
+
+    @Schema(description = "Data prevista para devolução (14 dias após o empréstimo)", example = "2025-03-30")
     private LocalDate data_devolucao;
 
     public Emprestimo() {

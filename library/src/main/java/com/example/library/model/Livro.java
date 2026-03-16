@@ -1,9 +1,20 @@
 package com.example.library.model;
 
+import io.swagger.v3.oas.annotations.media.Schema;
+
+@Schema(description = "Entidade que representa um livro no sistema")
 public class Livro {
+
+    @Schema(description = "ID único do livro", example = "1")
     private int id;
+
+    @Schema(description = "Título do livro", example = "Dom Casmurro")
     private String titulo;
+
+    @Schema(description = "Nome do autor", example = "Machado de Assis")
     private String autor;
+
+    @Schema(description = "Ano de publicação", example = "1899")
     private int ano_publicacao;
 
     public Livro() {

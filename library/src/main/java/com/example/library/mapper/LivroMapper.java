@@ -3,7 +3,9 @@ package com.example.library.mapper;
 import com.example.library.dto.request.LivroRequest;
 import com.example.library.dto.response.LivroResponse;
 import com.example.library.model.Livro;
+import org.springframework.stereotype.Component;
 
+@Component
 public class LivroMapper {
 
     public Livro toEntity(LivroRequest request) {
